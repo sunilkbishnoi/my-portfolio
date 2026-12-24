@@ -189,7 +189,7 @@ const HeroSection = () => {
             <div className="absolute inset-0 bg-gradient-to-r from-primary via-accent to-primary bg-[length:200%_100%] opacity-0 group-hover:opacity-100 group-hover:animate-[gradient-shift_2s_ease-in-out_infinite] transition-opacity" />
           </a>
           <a 
-            href="/Resume.pdf"
+            href={`${import.meta.env.BASE_URL}Resume.pdf`}
             download="Sunil_Bishnoi_Resume.pdf"
             className="group px-8 py-3 border border-accent/50 text-accent font-semibold rounded transition-all duration-300 hover:bg-accent/10 hover:border-accent hover:shadow-[0_0_20px_hsl(145_100%_45%/0.3)] flex items-center gap-2"
           >
